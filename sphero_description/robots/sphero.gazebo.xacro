@@ -58,6 +58,11 @@
       <publishWheelJointState>true</publishWheelJointState>
       <odometrySource>world</odometrySource>
       <robotBaseFrame>base_link</robotBaseFrame>
+      <rosDebugLevel>na</rosDebugLevel>
+      <publishWheelTF>false</publishWheelTF>
+      <wheelAcceleration>0</wheelAcceleration>
+      <wheelTorque>5</wheelTorque>
+      <publishTf>1</publishTf>
     </plugin>
   </gazebo>
 

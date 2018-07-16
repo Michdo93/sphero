@@ -133,7 +133,7 @@ include_directories(
 )
 
 link_directories(
-  /opt/ros/latest/lib
+  /opt/ros/kinetic/lib
 )
 
 ## Declare a C++ library

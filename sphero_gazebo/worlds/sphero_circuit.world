@@ -91,6 +91,7 @@
   </model>
   
   <model name="drc_practice_base_4x8_0">
+    <static>1</static>
     <pose frame="">-0.146396 -0.903118 0.029782 0 -0 0</pose>
     <!-- Inretial calculated as cuboid, Ix = m/12*(y2+z2),Iy = m/12*(x2+z2),Iz = m/12*(y2+x2)-->
     <link name="drc_practice_base::platform">
@@ -146,6 +147,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_3">
+    <static>1</static>
     <pose frame="">0.315581 0.035823 0.099548 -1e-06 -0 -1.61947</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -201,6 +203,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_8">
+    <static>1</static>
     <pose frame="">-0.652132 -1.14382 0.099548 -1e-06 1.05879e-22 -1.55009</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -256,6 +259,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_9">
+    <static>1</static>
     <pose frame="">0.2907 -1.12778 0.099548 -1e-06 -0 -1.58067</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -311,6 +315,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_2">
+    <static>1</static>
     <pose frame="">0.304742 -0.47945 0.099548 -1e-06 -0 1.54526</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -366,6 +371,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_4">
+    <static>1</static>
     <pose frame="">0.01874 0.243701 0.099548 -1e-06 -5.16988e-26 0.000348</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -421,6 +427,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_5">
+    <static>1</static>
     <pose frame="">-0.490747 0.239631 0.099548 -1e-06 8.27181e-25 0.01284</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -476,6 +483,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_6">
+    <static>1</static>
     <pose frame="">-0.684784 -0.095033 0.099548 -1e-06 -0 -1.55908</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -531,6 +539,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_7">
+    <static>1</static>
     <pose frame="">-0.674757 -0.6303 0.099548 -1e-06 -0 -1.5083</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -586,6 +595,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_0">
+    <static>1</static>
     <pose frame="">0.014089 -0.79869 0.099548 -1e-06 0 0</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -641,6 +651,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_1">
+    <static>1</static>
     <pose frame="">-0.390015 -1.45903 0.099548 -1e-06 0 0</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -696,6 +707,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_10">
+    <static>1</static>
     <pose frame="">0.287459 -1.65024 0.099548 -1e-06 -0 1.59485</pose>
     <link name="lumber_4x4x20::link">
       <inertial>
@@ -751,6 +763,7 @@
   </model>
   
   <model name="drc_practice_4x4x20_11">
+    <static>1</static>
     <pose frame="">-0.660348 -1.76781 0.099548 -1.5708 5.55112e-17 -1.54794</pose>
     <link name="lumber_4x4x20::link">
       <inertial>

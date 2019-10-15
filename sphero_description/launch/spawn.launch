@@ -9,6 +9,10 @@
     <arg name="y" default="0"/>
     <arg name="z" default="0.5"/>
 
+    <arg name="roll" default="0"/>
+    <arg name="pitch" default="0"/>
+    <arg name="yaw" default="0" />
+
 
   <node name="robot_state_publisher_sphero" pkg="robot_state_publisher" type="robot_state_publisher"
         respawn="false" output="screen">

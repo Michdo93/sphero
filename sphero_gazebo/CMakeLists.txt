@@ -114,7 +114,7 @@ INCLUDE_DIRS include
     gazebo
     SDF
   LIBRARIES
-	gazebo_sphero_controller
+	#gazebo_sphero_controller
 )
 
 ###########
@@ -137,9 +137,8 @@ link_directories(
 )
 
 ## Declare a C++ library
- add_library(gazebo_sphero_controller src/gazebo_sphero_controller.cpp
- )
-target_link_libraries(gazebo_sphero_controller gazebo_ros_utils ${GAZEBO_LIBRARIES} ${catkin_LIBRARIES} ${Boost_LIBRARIES})
+#add_library(gazebo_sphero_controller src/gazebo_sphero_controller.cpp)
+#target_link_libraries(gazebo_sphero_controller gazebo_ros_utils ${GAZEBO_LIBRARIES} ${catkin_LIBRARIES} ${Boost_LIBRARIES})
 
 ## Add cmake target dependencies of the library
 ## as an example, code may need to be generated before libraries

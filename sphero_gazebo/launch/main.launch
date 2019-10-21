@@ -3,7 +3,7 @@
 
   <arg name="robot" default="sphero"/>
   <arg name="debug" default="false"/>
-  <arg name="gui" default="true"/>
+  <arg name="gui" default="false"/>
   <arg name="headless" default="false"/>
   <arg name="verbose" default="true"/>
   <arg name="pause" default="false"/>

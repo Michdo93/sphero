@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <launch>
-    <param name="robot_description" command="$(find xacro)/xacro.py '$(find sphero_description)/urdf/sphero.xacro'"/>
+    <param name="robot_description" command="$(find xacro)/xacro '$(find sphero_description)/urdf/sphero.xacro'"/>
     <rosparam file="$(find sphero_description)/config/sphero_description_control.yaml"
             command="load"/>
 
